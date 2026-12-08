@@ -1,0 +1,19 @@
+==================================================
+Name: Snehashish Das | Roll No: 2601010060 | Date: Tue Dec  8 17:05:12 IST 2026
+==================================================
+
+--- CPU Information ---
+CPU Model : AMD Ryzen 7 250 w/ Radeon 780M Graphics
+CPU Cores : 4
+
+--- Memory (free -h) ---
+Total Memory: 5.8Gi
+Used Memory : 2.4Gi
+
+--- Top 3 Processes by CPU Usage ---
+PID: 1        CPU: 0.4  % CMD: /usr/lib/systemd/systemd
+PID: 2        CPU: 0.0  % CMD: [kthreadd]
+PID: 3        CPU: 0.0  % CMD: [pool_workqueue_release]
+
+==================================================
+Report generated successfully.
