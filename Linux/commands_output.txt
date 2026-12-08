@@ -1,0 +1,64 @@
+===== ls -la ~ =====
+total 72
+drwx------. 1 yato yato 1062 Dec  8 16:30 .
+drwxr-xr-x. 1 root root   16 Nov 15 14:49 ..
+-rw-------. 1 yato yato 1173 Nov 18 11:08 .bash_history
+-rw-r--r--. 1 yato yato   18 Jan 16  2026 .bash_logout
+-rw-r--r--. 1 yato yato  144 Jan 16  2026 .bash_profile
+-rw-r--r--. 1 yato yato  522 Jan 16  2026 .bashrc
+drwx------. 1 yato yato  270 Nov 15 15:19 .cache
+drwxr-xr-x. 1 yato yato  504 Nov 15 17:30 .config
+drwxr-xr-x. 1 yato yato    8 Nov 15 15:29 cse103_lab
+drwxr-xr-x. 1 yato yato    0 Nov 15 15:03 Desktop
+drwxr-xr-x. 1 yato yato    0 Nov 15 15:03 Documents
+drwxr-xr-x. 1 yato yato    0 Nov 15 15:03 Downloads
+-rw-r--r--. 1 yato yato   94 Nov 15 15:26 .gitconfig
+drwx------. 1 yato yato   20 Nov 15 15:03 .local
+drwxr-xr-x. 1 yato yato    0 Nov 15 15:03 Music
+drwxr-xr-x. 1 yato yato    0 Nov 15 15:03 Pictures
+drwxr-xr-x. 1 yato yato    0 Nov 15 15:03 Public
+drwx------. 1 yato yato   10 Nov 15 15:03 .ssh
+drwxr-xr-x. 1 yato yato    0 Nov 15 15:03 Templates
+-rw-r-----. 1 yato yato    5 Nov 15 15:10 .vboxclient-clipboard-tty1-control.pid
+-rw-r-----. 1 yato yato    5 Dec  8 16:29 .vboxclient-clipboard-tty2-control.pid
+-rw-r-----. 1 yato yato    5 Dec  8 16:29 .vboxclient-clipboard-tty2-service.pid
+-rw-r-----. 1 yato yato    5 Nov 15 15:10 .vboxclient-draganddrop-tty1-control.pid
+-rw-r-----. 1 yato yato    5 Dec  8 16:29 .vboxclient-draganddrop-tty2-control.pid
+-rw-r-----. 1 yato yato    5 Nov 15 15:10 .vboxclient-hostversion-tty1-control.pid
+-rw-r-----. 1 yato yato    5 Dec  8 16:29 .vboxclient-hostversion-tty2-control.pid
+-rw-r-----. 1 yato yato    5 Nov 15 15:10 .vboxclient-seamless-tty1-control.pid
+-rw-r-----. 1 yato yato    5 Dec  8 16:29 .vboxclient-seamless-tty2-control.pid
+drwxr-xr-x. 1 yato yato    0 Nov 15 15:03 Videos
+-rw-------. 1 yato yato 5176 Nov 15 15:10 .xsession-errors
+-rw-------. 1 yato yato 6673 Nov 15 15:04 .xsession-errors.old
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.4  0.3  39872 21408 ?        Ss   16:29   0:02 /usr/lib/systemd/systemd --switched-root --system --deserialize=55 rhgb
+root           2  0.0  0.0      0     0 ?        S    16:29   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    16:29   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   16:29   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   16:29   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   16:29   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   16:29   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   16:29   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I    16:29   0:00 [kworker/0:0-events]
+
+===== df -h =====
+Filesystem           Size  Used Avail Use% Mounted on
+/dev/sda3             13G  8.6G  4.1G  68% /
+devtmpfs             2.9G     0  2.9G   0% /dev
+tmpfs                2.9G  8.0K  2.9G   1% /dev/shm
+tmpfs                1.2G  1.5M  1.2G   1% /run
+none                 1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                 1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs                2.9G   32K  2.9G   1% /tmp
+/dev/sda3             13G  8.6G  4.1G  68% /home
+/dev/sda2            2.0G  387M  1.5G  22% /boot
+Linux_shared_folder  953G  872G   82G  92% /media/sf_Linux_shared_folder
+tmpfs                591M  212K  590M   1% /run/user/1000
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       2.4Gi       114Mi        29Mi       3.4Gi       3.4Gi
+Swap:          5.8Gi        20Ki       5.8Gi
